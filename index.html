@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episodic Memory Task</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <div id="app" class="app-container">
+        <header class="app-header">
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div class="task-info">
+                <span id="task-title">Episodic Memory Task</span>
+            </div>
+        </header>
+
+        <main id="main-content" class="content-area">
+            <!-- Content will be injected here via JavaScript -->
+            <div id="screen-container" class="fade-in"></div>
+        </main>
+
+        <footer class="app-footer">
+            <button id="next-btn" class="primary-btn hidden">다음</button>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+</html>
